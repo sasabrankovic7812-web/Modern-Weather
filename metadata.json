@@ -1,0 +1,6 @@
+{
+  "name": "Weather & Radar",
+  "description": "A high-fidelity weather application featuring hourly forecasts, interactive radar maps, severe weather alerts, and AI weather commentary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
